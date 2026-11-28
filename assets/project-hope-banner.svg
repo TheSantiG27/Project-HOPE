@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+<title id="title">Project HOPE aerospace engineering banner</title>
+<desc id="desc">A dark navy technical banner with a geometric orbital trajectory and the Project HOPE name.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071827"/><stop offset="1" stop-color="#102D46"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39BDEB"/><stop offset="1" stop-color="#1677C8"/></linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#A8C2D6" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/><rect width="1280" height="640" fill="url(#grid)"/>
+<g fill="none" stroke="url(#line)" stroke-width="3">
+  <path d="M690 500C850 350 885 145 1115 105" opacity=".8"/>
+  <path d="M640 570C835 420 950 300 1195 270" opacity=".4" stroke-dasharray="8 12"/>
+  <ellipse cx="990" cy="300" rx="230" ry="105" transform="rotate(-28 990 300)" opacity=".7"/>
+  <path d="M1010 85L1040 145L1105 155L1055 198L1068 264L1010 230L952 264L965 198L915 155L980 145Z" opacity=".55"/>
+</g>
+<g transform="translate(990 300) rotate(28)" fill="none" stroke="#F4F7FA" stroke-width="5" stroke-linejoin="round">
+  <path d="M0 -115C-28 -76 -38 -24 -38 35L0 75L38 35C38 -24 28 -76 0 -115Z"/>
+  <path d="M-38 18L-77 65L-34 58M38 18L77 65L34 58"/>
+  <path d="M-12 74L0 108L12 74"/>
+  <circle cx="0" cy="-12" r="13" stroke="#39BDEB"/>
+</g>
+<g font-family="Inter, Arial, sans-serif" fill="#F4F7FA">
+  <text x="105" y="250" font-size="30" letter-spacing="9" fill="#39BDEB" font-weight="600">INDEPENDENT AEROSPACE ENGINEERING</text>
+  <text x="100" y="355" font-size="104" font-weight="700" letter-spacing="5">PROJECT HOPE</text>
+  <text x="108" y="415" font-size="27" letter-spacing="5" fill="#C6D5E0">HANDS-ON ROCKET PROPULSION &amp; ENGINEERING</text>
+  <path d="M108 465H570" stroke="#39BDEB" stroke-width="4"/>
+  <text x="108" y="515" font-size="24" letter-spacing="4" fill="#DCE7EF">EXPLORE. LEARN. BUILD. EXPERIMENT.</text>
+</g>
+<g fill="#39BDEB"><circle cx="690" cy="500" r="7"/><circle cx="1115" cy="105" r="7"/><circle cx="1195" cy="270" r="5"/></g>
+</svg>
