@@ -1,4 +1,8 @@
 # Project HOPE
+
+<p align="center">
+  <img src="assets/project-hope-mark.svg" alt="Project HOPE minimalist geometric rocket emblem" width="280" />
+</p>
 ## Hands-On Rocket Propulsion & Engineering
 
 **Explore. Learn. Build. Experiment.**
