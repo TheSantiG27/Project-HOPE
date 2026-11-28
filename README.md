@@ -1,133 +1,91 @@
-# PROJECT HOPE
+# Project HOPE
 ## Hands-On Rocket Propulsion & Engineering
 
-An independent aerospace engineering project focused on rocket propulsion, vehicle design, avionics, telemetry, simulation, experimental testing, manufacturing, and flight validation.
+**Explore. Learn. Build. Experiment.**
 
----
+Project HOPE is an independent, hands-on aerospace engineering initiative led by Santiago Gonzalez. Its purpose is to explore aerospace disciplines one at a time by combining foundational learning, engineering calculations, simulation, practical experiments, and clear technical documentation.
 
-## 🚀 Project Overview
+The project is designed as a place to learn by doing. Each discipline begins with manageable concepts and grows through small, achievable projects. The goal is to build breadth across aerospace engineering, develop practical skills, and discover which areas are most interesting through experience.
 
-Project HOPE is a long-term independent engineering project created to develop practical aerospace engineering experience through the design, analysis, simulation, construction, testing, and eventual flight of a small experimental rocket system.
+## Engineering areas
 
-The project combines multiple areas of aerospace and mechanical engineering, including:
-
-- Rocket propulsion
-- Aerodynamics
-- Structures
-- Avionics
-- Telemetry
-- Embedded systems
-- CAD and manufacturing
-- Flight simulation
-- Experimental testing
-- Data analysis
-- Systems engineering
-
-The project is designed around an iterative engineering process:
-
-**Research → Design → Simulate → Build → Test → Analyze → Improve**
-
----
-
-## 🎯 Long-Term Objective
-
-The long-term objective of Project HOPE is to design, analyze, build, test, and eventually fly a small experimental rocket carrying an independently developed flight computer and telemetry system.
-
-Experimental flight data will be compared against analytical and simulation results to validate engineering models and identify areas for improvement.
-
-A secondary objective is to develop a conceptual two-stage rocket system and analyze its propulsion and flight performance.
-
----
-
-## 🛰️ Project Phases
-
-| Phase | Description | Status |
+| Area | Focus | Example project |
 |---|---|---|
-| 01 | Propulsion Research & Mission Requirements | 🔵 Not Started |
-| 02 | Propulsion Performance Simulation | ⚪ Not Started |
-| 03 | Experimental Propulsion / Cold-Flow Test System | ⚪ Not Started |
-| 04 | Flight Computer & Avionics | ⚪ Not Started |
-| 05 | Telemetry & Ground Station | ⚪ Not Started |
-| 06 | Rocket Vehicle Design | ⚪ Not Started |
-| 07 | Vehicle Simulation & Integration | ⚪ Not Started |
-| 08 | Manufacturing & Ground Integration | ⚪ Not Started |
-| 09 | Flight Test & Experimental Data | ⚪ Not Started |
-| 10 | Final Design Review & Two-Stage Concept | ⚪ Not Started |
+| Aerodynamics | Airflow, lift, drag, airfoils | Build a small DIY wind tunnel and compare observations with XFLR5 |
+| Structures & Materials | Stress, strain, deformation, material behavior | Build a simple test fixture and compare material behavior |
+| Propulsion | Thrust, momentum, fluids, engine performance | Conduct a safe cold-flow demonstration and model propulsion performance |
+| Flight Mechanics | Stability, forces, moments, aircraft motion | Build and test a small glider |
+| Orbital Mechanics | Orbits, velocity, trajectories, mission design | Model a satellite orbit using STK or Python |
+| Manufacturing | CAD, fabrication, tolerances, inspection | Design and manufacture a small aerospace-style component |
 
----
+These areas are a learning roadmap, not a commitment to specialize in one discipline. The order and projects may evolve as skills, interests, and resources develop.
 
-## 🧠 Engineering Approach
+## How each project works
 
-Project HOPE follows a systems-engineering approach in which requirements are established before design decisions are made and major systems are progressively analyzed, tested, integrated, and validated.
+Each topic follows an iterative engineering workflow:
 
-Each phase will produce documented engineering work, including calculations, simulations, CAD models, test procedures, experimental data, design revisions, and conclusions.
+**Learn → Calculate → Simulate → Build → Test → Analyze → Improve → Document**
 
-Failures and unexpected results will be documented as part of the engineering process rather than omitted.
+Projects will emphasize practical work while keeping the theory approachable. Not every project requires expensive equipment; DIY materials, reusable tools, and accessible software will be prioritized where practical.
 
----
+A completed project should include, as appropriate:
 
-## 🛠️ Current Capabilities
+- Objective and engineering question
+- Background concepts and key equations
+- Design requirements and decisions
+- Materials, tools, and software
+- Method or experimental procedure
+- Calculations, measurements, and results
+- Photos, CAD, simulation files, or code
+- Limitations, unexpected results, and improvements
+- Conclusions and lessons learned
 
-### Existing Skills
-- SolidWorks / Fusion
-- Basic workshop and fabrication skills
-- Mechanical tools and equipment
-- Basic Microsoft Office
-- Teamwork and collaboration
+## Repository organization
 
-### Available Resources
-- Mechanical workshop
-- Automotive tools and equipment
-- CAD software
-- Mechanical engineering mentorship
-- Personal computer
+```text
+Project-HOPE/
+├── 01-Aerodynamics/
+├── 02-Structures-Materials/
+├── 03-Propulsion/
+├── 04-Flight-Mechanics/
+├── 05-Orbital-Mechanics/
+├── 06-Manufacturing/
+├── Resources/
+├── Engineering-Notebook/
+└── Portfolio/
+```
 
-### Skills to Develop
-- Rocket propulsion
-- Fluid mechanics
-- Aerodynamics
-- Embedded systems
-- Electronics
-- Python
-- Sensor integration
-- Telemetry
-- Data analysis
-- Rocket simulation
-- Systems engineering
-- Experimental testing
+Each discipline folder will contain its learning notes and project work. The Engineering Notebook will capture ongoing progress, while Portfolio will contain polished summaries of completed projects.
 
----
+## Tools and software
 
-## 📚 Documentation
+Tools will be selected based on the project. Potential tools include:
 
-All major design decisions, calculations, experiments, failures, revisions, and results will be documented throughout the project.
+- **CAD:** SolidWorks and other accessible CAD tools
+- **Aerodynamics:** XFLR5
+- **CFD / FEA:** ANSYS tools when available and appropriate
+- **Rocket and flight simulation:** OpenRocket
+- **Mission analysis:** STK
+- **Programming and data analysis:** Python and spreadsheets
+- **Fabrication and measurement:** accessible workshop tools and instruments
 
-Documentation will be organized by project phase.
+Software access and project requirements will be confirmed before each activity.
 
----
+## Current status
 
-## 📈 Project Status
+**Status:** Initial setup and roadmap development  
+**First planned discipline:** Aerodynamics  
+**First planned project:** Mini DIY Wind Tunnel
 
-**Current Phase:** Phase 1 — Propulsion Research & Mission Requirements
+The first project will focus on building a small, low-cost airflow test setup, learning basic flow and aerodynamic concepts, observing simple test articles, and comparing appropriate results with simulation. The exact design and test method will be established before construction.
 
-**Overall Status:** 🟡 In Development
+## Safety and responsible experimentation
 
-**Target:** Develop a progressively more capable experimental rocket system while building practical aerospace engineering experience.
+Safety is a requirement in every project. Experiments will be selected and designed for the available equipment, supervision, and environment. Testing involving combustion, energetic materials, pressure systems, high voltage, rotating machinery, or flight will not be improvised at home. Such activities require appropriate qualified supervision, purpose-built equipment, applicable regulations, and established safety procedures. Rocket propulsion activities will use recognized, commercially manufactured systems and approved rocketry practices.
 
----
+## Project lead
 
-## ⚠️ Safety
-
-Project HOPE will prioritize safe engineering practices and compliance with applicable laws, regulations, range requirements, and recognized rocketry safety standards.
-
-No propulsion or flight testing will be conducted until the necessary design reviews, safety procedures, supervision, equipment, and launch infrastructure are in place.
-
----
-
-## 👤 Project Lead
-
-**Santiago Gonzalez**
-
+**Santiago Gonzalez**  
 Independent Aerospace Engineering Project
 
 ---
