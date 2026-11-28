@@ -1,7 +1,11 @@
 # Project HOPE
 
 <p align="center">
-  <img src="assets/project-hope-mark.svg" alt="Project HOPE minimalist geometric rocket emblem" width="280" />
+  <img src="assets/project-hope-banner.svg" alt="Project HOPE aerospace engineering banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/project-hope-mark.svg" alt="Project HOPE minimalist geometric rocket emblem" width="180" />
 </p>
 ## Hands-On Rocket Propulsion & Engineering
 
@@ -48,12 +52,12 @@ A completed project should include, as appropriate:
 
 ```text
 Project-HOPE/
-├── 01-Aerodynamics/
-├── 02-Structures-Materials/
-├── 03-Propulsion/
-├── 04-Flight-Mechanics/
-├── 05-Orbital-Mechanics/
-├── 06-Manufacturing/
+├── Aerodynamics/
+├── Structures-and-Materials/
+├── Propulsion/
+├── Flight-Mechanics/
+├── Orbital-Mechanics/
+├── Manufacturing/
 ├── Resources/
 ├── Engineering-Notebook/
 └── Portfolio/
